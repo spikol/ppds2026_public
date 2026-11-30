@@ -8,7 +8,7 @@ slowGPT is a search tool for the PPDS course material. Type a question in Englis
 
 > **Warning:** slowGPT only finds passages; it does not write answers, and its results can miss things. If slowGPT and Absalon disagree, the official course pages on Absalon take precedence.
 
-## This Repository is for sharing `py` and `ipynb`files and other files.
+## This Repository is for sharing `py` and `ipynb` files and other files.
 
 This repository is where the teachers share Python files (`.py`) and Jupyter notebooks (`.ipynb`) for Python Programming for Data Science, Block 2, 2026-27.
 
