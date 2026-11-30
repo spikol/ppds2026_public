@@ -1,0 +1,107 @@
+
+# Python, conda and VS Code on Windows: cheat sheet
+
+**Bottom line:** VS Code needs the path to your conda env's `python.exe`. Select it directly and most problems disappear.
+
+## 1. Find conda and Python
+
+Open **Anaconda Prompt** (Start menu):
+
+```
+where conda
+where python
+conda env list
+```
+
+Typical install folders:
+
+- `C:\Users\<you>\miniconda3` or `anaconda3`
+- `C:\ProgramData\miniconda3`
+- `C:\miniconda3`
+
+Env interpreter path: `C:\Users\<you>\miniconda3\envs\<env>\python.exe`
+
+## 2. Select the interpreter in VS Code (most reliable)
+
+1. `Ctrl+Shift+P`, then **Python: Select Interpreter**
+2. Choose the env, or **Enter interpreter path...** then **Find...**
+3. Pick `...\envs\<env>\python.exe`
+4. For notebooks, pick the same env as the kernel (top right)
+
+## 3. Point VS Code at conda
+
+User `settings.json` (`Ctrl+Shift+P`, then **Preferences: Open User Settings (JSON)**):
+
+```json
+"python.condaPath": "C:\\Users\\<you>\\miniconda3\\Scripts\\conda.exe"
+```
+
+Then run **Developer: Reload Window**.
+
+If the setting is ignored, check that the **Python Environments** extension is installed and enabled.
+
+## 4. Add Python to PATH
+
+GUI:
+
+1. Start, then **Edit environment variables for your account**
+2. Select **Path**, then **Edit**, then **New**
+3. Add the folder holding `python.exe` and its `Scripts` folder
+4. Restart VS Code and all terminals
+
+PowerShell:
+
+```powershell
+$p = "C:\Users\<you>\miniconda3"
+[Environment]::SetEnvironmentVariable("Path", "$p;$p\Scripts;" + [Environment]::GetEnvironmentVariable("Path","User"), "User")
+```
+
+Check:
+
+```
+python --version
+where python
+conda --version
+```
+
+## 5. Let PowerShell use conda (cleaner than editing PATH)
+
+```
+conda init powershell
+conda init cmd.exe
+```
+
+If scripts are blocked:
+
+```
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+```
+
+## 6. Fix ipykernel
+
+```
+conda activate <env>
+conda install ipykernel
+python -c "import ipykernel, sys; print(ipykernel.__version__, sys.executable)"
+python -m ipykernel install --user --name <env> --display-name "Python (<env>)"
+jupyter kernelspec list
+```
+
+Install into the env itself. A bare `pip install` often hits the base env.
+
+## 7. Common problems
+
+| Symptom | Fix |
+|---|---|
+| `python` opens Microsoft Store | Turn off `python.exe` and `python3.exe` under **Settings > Apps > Advanced app settings > App execution aliases** |
+| VS Code cannot find conda | Set `python.condaPath`, or select the interpreter by path |
+| `No module named ipykernel_launcher` | Kernel points at an env without ipykernel; reinstall in that env |
+| Kernel dies or will not start | `conda install pyzmq jupyter_client jupyter_core`; allow `python.exe` in antivirus or firewall |
+| Activation fails in PowerShell | `conda init powershell` and the execution policy fix above |
+| Odd failures with spaces or non-ASCII in user path | Create the env in a plain path: `conda create -p C:\envs\myenv` |
+| Stale conda cache | `conda clean --all` |
+
+## 8. Debugging
+
+- VS Code **Output** panel, then **Jupyter** dropdown for kernel errors
+- `conda info` and `jupyter kernelspec list` for the full picture

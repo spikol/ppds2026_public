@@ -1,5 +1,11 @@
 # PPDS 2026: course files
 
+Python files (`.py`), Jupyter notebooks (`.ipynb`) and worksheets for **Python Programming for Data Science**, Block 2, 2026-27, shared by the teachers.
+
+This repository is **download only**. You can view and download everything here, but you cannot upload, change or delete files.
+
+Hand-ins, quizzes and announcements are on Absalon, not here.
+
 ## slowGPT: search the course material
 
 **<https://spikol.github.io/slowgpt/>**
@@ -8,31 +14,28 @@ slowGPT is a search tool for the PPDS course material. Type a question in Englis
 
 > **Warning:** slowGPT only finds passages; it does not write answers, and its results can miss things. If slowGPT and Absalon disagree, the official course pages on Absalon take precedence.
 
-## This Repository is for sharing `py` and `ipynb` files and other files.
-
-This repository is where the teachers share Python files (`.py`) and Jupyter notebooks (`.ipynb`) for Python Programming for Data Science, Block 2, 2026-27.
-
-It is **download only**. You can view and download everything here, but you cannot upload, change or delete files. Only the teachers can do that.
-
-Hand-ins, quizzes and announcements are still on Absalon, not here.
-
 ## What is where
 
-All files are in the `weeks` folder, one folder per course week:
-
-```
-weeks/
-├── week01/
-├── week02/
-├── week03/
-├── week04/
-├── week05/
-├── week06/
-├── week07/
-└── week08/
-```
+| Folder | Contents |
+| --- | --- |
+| [`weeks/`](weeks/) | Course files, one folder per course week (`week01` to `week08`) |
+| [`installer help/`](installer%20help/) | Help with installing and setting up Python, conda and VS Code |
 
 A week's folder is empty until the files for that week are shared.
+
+### Shared so far
+
+| Week | Files |
+| --- | --- |
+| [Week 1](weeks/week01/) | Monday and Wednesday worksheets, with solutions |
+| [Week 2](weeks/week02/) | Monday zodiac worksheet and Wednesday worksheet, with solutions |
+| [Week 3](weeks/week03/) | Monday worksheet, helper notebook (lists recap), review practice notebook for weeks 1 to 3 |
+
+Solutions are added after the class where the worksheet is used.
+
+### Installer help
+
+- [Windows 11: Python, conda and VS Code cheat sheet](installer%20help/win11%20helpers/win11.txt)
 
 ## How to download
 
@@ -54,7 +57,7 @@ git pull
 
 ## Working with the files
 
-Save your own work as a **copy** with a new name, for example `week03_lists_mine.py`. If you edit the original file and download or pull again later, your changes can be overwritten or cause a conflict.
+Save your own work as a **copy** with a new name, for example `week03_helper_mine.ipynb`. If you edit the original file and download or pull again later, your changes can be overwritten or cause a conflict.
 
 ## Something wrong?
 
