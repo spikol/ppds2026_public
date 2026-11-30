@@ -16,7 +16,7 @@
 
 ## The Wheel
 
-![Chinese zodiac wheel](../../../images/chinese-zodiac.png)
+![Chinese zodiac wheel](images/chinese-zodiac.png)
 
 The Chinese zodiac has **12 animals** in a fixed order: Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog, Pig. Each year belongs to one animal, and the cycle repeats every 12 years.
 

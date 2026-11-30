@@ -4,7 +4,7 @@
 
 For TAs and for checking your own work **after** you have tried the exercises. All code and outputs below were run in Python.
 
-![Chinese zodiac wheel](../../../images/chinese-zodiac.png)
+![Chinese zodiac wheel](images/chinese-zodiac.png)
 
 ---
 
