@@ -1,5 +1,13 @@
 # PPDS 2026: course files
 
+## slowGPT: search the course material
+
+**<https://spikol.github.io/slowgpt/>**
+
+slowGPT is a search tool for the PPDS course material. Type a question in English or Danish, for example "What is the difference between a list and a tuple?" or "Hvordan foregår eksamen?", and it finds the passages in the course files that match the meaning of your question. It runs in your browser, so your question never leaves your computer.
+
+> **Warning:** slowGPT only finds passages; it does not write answers, and its results can miss things. If slowGPT and Absalon disagree, the official course pages on Absalon take precedence.
+
 This repository is where the teachers share Python files (`.py`) and Jupyter notebooks (`.ipynb`) for Python Programming for Data Science, Block 2, 2026-27.
 
 It is **download only**. You can view and download everything here, but you cannot upload, change or delete files. Only the teachers can do that.
