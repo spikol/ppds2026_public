@@ -30,7 +30,7 @@ A week's folder is empty until the files for that week are shared.
 | [Week 1](weeks/week01/) | Monday and Wednesday worksheets, with solutions |
 | [Week 2](weeks/week02/) | Monday zodiac worksheet and Wednesday worksheet, with solutions |
 | [Week 3](weeks/week03/) | Monday worksheet, helper notebook (lists recap), Wednesday code-along notebook, Wednesday nested loops exercise, Wednesday CSV exercise (`2026_w03_wed_csv_exercise.py` with its data file `cities_exercise.csv`), nested loop transpose video (`transpose_nested_loop.mp4`), review practice notebook for weeks 1 to 3. Optional RegX workshop in [`regx/`](weeks/week03/regx/): slides (PDF), code-along notebook and worksheet notebook |
-| [Week 4](weeks/week04/) | Monday "Naughty or Nice" slides (PDF), three mini worksheets (sessions 1 to 3), data file `naught_nice.csv`, ready-made `out.csv` for sessions 2 and 3, review cheat sheet for weeks 3 and 4 (PDF) |
+| [Week 4](weeks/week04/) | Monday "Naughty or Nice" slides (PDF), three mini worksheets (sessions 1 to 3), Session 1 exercise file `v5_nn_exercise.py` with its data file `naught_nice.csv`, ready-made `out.csv` for sessions 2 and 3, review cheat sheet for weeks 3 and 4 (PDF) |
 
 Solutions are added after the class where the worksheet is used.
 
