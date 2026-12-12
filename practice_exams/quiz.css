@@ -1,0 +1,24 @@
+body { counter-reset: question; }
+.question { border: 1px solid #d0d7de; border-radius: 6px; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.question::before { counter-increment: question; content: "Question " counter(question); display: block;
+                    font-size: 0.85rem; color: #57606a; margin-bottom: 0.25rem; }
+.question .source { font-size: 0.8rem; color: #57606a; margin-left: 0.5rem; }
+.question .kind { font-size: 0.85rem; font-style: italic; color: #57606a; margin-bottom: 0.25rem; }
+.question ul.options { list-style: none; padding-left: 0; }
+.question ul.options li { margin: 0.4rem 0; padding: 0.15rem 0.4rem; border-radius: 4px; }
+.question ul.options li.correct-option { background: #dafbe1; }
+.question ul.options label { cursor: pointer; }
+.question .explanation { display: none; background: #f6f8fa; border-left: 4px solid #2da44e;
+                         padding: 0.5rem 1rem; margin-top: 0.75rem; }
+.feedback { margin: 0.5rem 0 0; }
+.feedback.right { color: #1a7f37; font-weight: 600; }
+.feedback.wrong { color: #cf222e; font-weight: 600; }
+#score { position: sticky; top: 0; background: white; font-weight: 600; padding: 0.5rem 0;
+         border-bottom: 1px solid #d0d7de; z-index: 10; }
+.question .da { font-style: italic; color: #444; }
+.question ul.options li.wrong-choice { background: #ffebe9; }
+.feedback.partly { color: #9a6700; font-weight: 600; }
+.finish-button { margin-left: 1rem; }
+#score { display: flex; align-items: center; justify-content: space-between; }
+#finish { margin: 2rem 0; text-align: center; }
+#finish .final-score { font-weight: 600; font-size: 1.1rem; }
