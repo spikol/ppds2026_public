@@ -14,12 +14,21 @@ slowGPT is a search tool for the PPDS course material. Type a question in Englis
 
 > **Warning:** slowGPT only finds passages; it does not write answers, and its results can miss things. If slowGPT and Absalon disagree, the official course pages on Absalon take precedence.
 
+## Practice exams
+
+**<https://spikol.github.io/ppds2026_public/practice_exams/>**
+
+Three practice exams on weeks 1 to 5 (variables, strings, lists, dictionaries, tuples, functions, loops, files, NumPy, Pandas and Matplotlib), plus a mixed exam with 25 random questions. Each exam has 25 questions: 15 True/False and 10 "select all correct", in English with a Danish translation. Give yourself 90 minutes; notes are allowed, as in the real exam. When you are done, press **Show score and answers** to see your score, the correct answers and an explanation for every question. Nothing is saved or sent anywhere.
+
+> These are practice questions: the real exam may look different.
+
 ## What is where
 
 | Folder | Contents |
 | --- | --- |
 | [`weeks/`](weeks/) | Course files, one folder per course week (`week01` to `week08`) |
 | [`installer help/`](installer%20help/) | Help with installing and setting up Python, conda and VS Code |
+| [`practice_exams/`](practice_exams/) | The practice exams website (open it with the link above, not the files) |
 
 A week's folder is empty until the files for that week are shared.
 
