@@ -65,6 +65,9 @@ and later fetch new files by running this inside the folder:
 git pull
 ```
 
+This repository currently does not require Git LFS. If future files use Git
+LFS, install it before pulling them; see <https://git-lfs.com/>.
+
 ## Working with the files
 
 Save your own work as a **copy** with a new name, for example `week03_helper_mine.ipynb`. If you edit the original file and download or pull again later, your changes can be overwritten or cause a conflict.
